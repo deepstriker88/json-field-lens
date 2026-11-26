@@ -1,0 +1,38 @@
+{
+  "name": "json-field-lens",
+  "version": "0.1.0",
+  "description": "Select, validate and rename scalar fields from parsed JSON records.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    "types": "./src/index.d.ts",
+    "default": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test tests/projection.test.js"
+  },
+  "types": "./src/index.d.ts",
+  "funding": {
+    "type": "individual",
+    "url": "https://buymeacoffee.com/eztoolgo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepstriker88/json-field-lens.git"
+  },
+  "bugs": {
+    "url": "https://github.com/deepstriker88/json-field-lens/issues"
+  },
+  "homepage": "https://github.com/deepstriker88/json-field-lens#readme",
+  "publishConfig": {
+    "access": "public"
+  }
+}
